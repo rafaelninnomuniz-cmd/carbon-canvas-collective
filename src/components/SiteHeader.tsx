@@ -18,14 +18,14 @@ function LangToggle() {
   const { lang, setLang, t } = useLang();
   return (
     <div className="flex items-center rounded-md border border-border/60 text-xs font-mono" role="group" aria-label={t("Idioma", "Language")}>
-      {(["pt", "en"] as const).map((l) => (
+      {(["pt", "en", "zh"] as const).map((l) => (
         <button
           key={l}
           onClick={() => setLang(l)}
           aria-pressed={lang === l}
           className={`px-2 py-1 uppercase transition ${lang === l ? "bg-primary/15 text-primary" : "text-muted-foreground hover:text-foreground"}`}
         >
-          {l}
+          {l === "zh" ? "中文" : l}
         </button>
       ))}
     </div>

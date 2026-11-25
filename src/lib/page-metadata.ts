@@ -1,5 +1,5 @@
 // Keep browser metadata aligned with the selected language without changing public URLs.
-export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly string[] }> = {
+export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly string[]; zh: readonly string[] }> = {
   "/": {
     "pt": [
       "Rafael Muniz — Engenheiro, Pesquisador e Consultor",
@@ -12,7 +12,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Disruptive technologies and innovative projects converting waste into advanced materials such as carbon precursors and graphene.",
       "Rafael Muniz — Engineer, Researcher and Consultant",
       "Disruptive technologies and innovative projects converting waste into advanced materials such as carbon precursors and graphene."
-    ]
+    ],
+    "zh": ["Rafael Muniz — 工程师、研究者与顾问", "专注于颠覆性技术与创新项目，将废弃物转化为碳前驱体和石墨烯等先进材料。", "Rafael Muniz — 工程师、研究者与顾问", "专注于颠覆性技术与创新项目，将废弃物转化为碳前驱体和石墨烯等先进材料。"]
   },
   "/sobre": {
     "pt": [
@@ -26,7 +27,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Rafael Muniz’s career as an engineer, researcher, consultant, and educator in advanced carbon materials.",
       "About — Rafael Muniz",
       "An engineer and researcher working at the intersection of sustainability, materials science, and industrial innovation."
-    ]
+    ],
+    "zh": ["关于 — Rafael Muniz", "Rafael Muniz 的职业历程：先进碳材料领域的工程师、研究者、顾问和教育者。", "关于 — Rafael Muniz", "Rafael Muniz 的职业历程：先进碳材料领域的工程师、研究者、顾问和教育者。"]
   },
   "/servicos": {
     "pt": [
@@ -40,7 +42,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "R&D consulting, process development, feasibility analysis, and training in advanced carbon materials.",
       "Services — Consulting & R&D",
       "Strategic and technical support for innovation projects involving carbon materials and graphene."
-    ]
+    ],
+    "zh": ["服务 — Rafael Muniz", "先进碳材料领域的研发咨询、工艺开发、可行性分析与培训。", "服务 — Rafael Muniz", "先进碳材料领域的研发咨询、工艺开发、可行性分析与培训。"]
   },
   "/texgenera": {
     "pt": [
@@ -54,7 +57,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "TexGenera is a Brazilian deeptech company converting multicomponent textile waste into carbon precursors and graphene using proprietary advanced pyrolysis. Rafael Muniz is CTO.",
       "TexGenera — The Alchemy of Carbon",
       "Proprietary pyrolysis transforms textile waste into graphene and high-value carbon materials. TRL 5 validated with the SENAI Innovation Institute for Electrochemistry."
-    ]
+    ],
+    "zh": ["TexGenera — 以纺织废弃物制备石墨烯 | Rafael Muniz", "TexGenera 是巴西深科技企业，以专有先进热解技术将多组分纺织废弃物转化为碳前驱体和石墨烯。Rafael Muniz 担任 CTO。", "TexGenera — 以纺织废弃物制备石墨烯 | Rafael Muniz", "TexGenera 是巴西深科技企业，以专有先进热解技术将多组分纺织废弃物转化为碳前驱体和石墨烯。Rafael Muniz 担任 CTO。"]
   },
   "/tecnologias": {
     "pt": [
@@ -68,7 +72,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Thermochemical and biochemical technologies for converting waste into energy: pyrolysis, gasification, and anaerobic digestion.",
       "Technologies — Waste-to-Energy Conversion | Rafael Muniz",
       "Pyrolysis, gasification, and anaerobic digestion: technological pathways for decarbonization and the circular economy."
-    ]
+    ],
+    "zh": ["技术 — 热解、气化与厌氧消化 | Rafael Muniz", "将废弃物转化为能源的热化学与生化技术：热解、气化和厌氧消化。", "技术 — 热解、气化与厌氧消化 | Rafael Muniz", "将废弃物转化为能源的热化学与生化技术：热解、气化和厌氧消化。"]
   },
   "/projetos": {
     "pt": [
@@ -82,7 +87,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Key ongoing projects: graphene from textile waste, smart materials, wastewater sludge pyrolysis, and UPC + BESS hybrid generators.",
       "Projects — Ongoing Portfolio | Rafael Muniz",
       "Graphene, smart materials, Retransformar, and UPC + BESS: applied projects at industrial scale."
-    ]
+    ],
+    "zh": ["项目 — Rafael Muniz", "在研重点项目：纺织废弃物制石墨烯、智能材料、污水污泥热解以及 UPC + BESS 混合发电机。", "项目 — Rafael Muniz", "在研重点项目：纺织废弃物制石墨烯、智能材料、污水污泥热解以及 UPC + BESS 混合发电机。"]
   },
   "/pesquisa": {
     "pt": [
@@ -96,7 +102,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Research into waste conversion, graphene synthesis, and carbon precursor development.",
       "Research — Advanced Carbon Materials | Rafael Muniz",
       "Synthesis and characterization of graphene-based and advanced carbon materials from waste."
-    ]
+    ],
+    "zh": ["研究 — Rafael Muniz", "废弃物转化、石墨烯合成和碳前驱体开发方面的研究方向。", "研究 — Rafael Muniz", "废弃物转化、石墨烯合成和碳前驱体开发方面的研究方向。"]
   },
   "/publicacoes": {
     "pt": [
@@ -110,7 +117,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Scientific publications by Rafael Ninno Muniz on sustainable energy, thermal waste treatment, pyrolysis, biomass, and intelligent systems.",
       "Publications — Rafael Ninno Muniz",
       "Articles, theses, and chapters linked to the ResearchGate profile (70+ publications, 13.7k+ reads)."
-    ]
+    ],
+    "zh": ["出版物 — Rafael Ninno Muniz", "Rafael Ninno Muniz 在可持续能源、废弃物热处理、热解、生物质和智能系统领域的科学出版物。", "出版物 — Rafael Ninno Muniz", "Rafael Ninno Muniz 在可持续能源、废弃物热处理、热解、生物质和智能系统领域的科学出版物。"]
   },
   "/contato": {
     "pt": [
@@ -124,7 +132,8 @@ export const pageMetadata: Record<string, { pt: readonly string[]; en: readonly 
       "Contact Rafael Muniz for consulting, research partnerships, speaking engagements, or innovation projects.",
       "Contact — Rafael Muniz",
       "Let’s discuss your advanced carbon materials project."
-    ]
+    ],
+    "zh": ["联系 — Rafael Muniz", "如需咨询、科研合作、演讲或创新项目，请联系 Rafael Muniz。", "联系 — Rafael Muniz", "如需咨询、科研合作、演讲或创新项目，请联系 Rafael Muniz。"]
   }
 };
 
