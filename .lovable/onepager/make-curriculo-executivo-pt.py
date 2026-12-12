@@ -11,8 +11,8 @@ from playwright.async_api import async_playwright
 from pypdf import PdfReader, PdfWriter
 
 ROOT = Path('/dev-server')
-OUT = Path('/mnt/documents/curriculo-executivo-rafael-ninno-muniz-PT_v2.pdf')
-WORK = Path('/tmp/cv-executivo-v2')
+OUT = Path('/mnt/documents/curriculo-executivo-rafael-ninno-muniz-PT_v3.pdf')
+WORK = Path('/tmp/cv-executivo-v3')
 WORK.mkdir(parents=True, exist_ok=True)
 
 BG = (11, 18, 20)
@@ -86,7 +86,7 @@ metrics = [
     ('70+', 'Consultorias e laudos técnicos industriais concluídos'),
     ('100+', 'Publicações científicas e relatórios técnicos executados'),
     ('14.5k+', 'Leituras e citações na comunidade científica mundial'),
-    ('4 + 2', 'Projetos em execução e usinas em operação'),
+    ('4 + 2', '4 Projetos em execução e 2 Usinas em operação'),
 ]
 metrics_html = ''.join(f'<div class="metric"><strong>{value}</strong><span>{label}</span></div>' for value, label in metrics)
 
@@ -141,48 +141,48 @@ html, body {{ width: 210mm; height: 297mm; }}
 body {{ background: #0b1214; color: #e6eef0; font-family: "Noto Sans", sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
 a {{ color: inherit; text-decoration: none; }}
 .page {{ width: 210mm; height: 297mm; overflow: hidden; display: flex; flex-direction: column; }}
-.hero {{ height: 56mm; flex: none; padding: 7mm 11mm 0; background: url('{hero}') center / 100% 100% no-repeat; }}
-.eyebrow {{ color: {BLUE}; font-size: 7pt; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }}
-h1 {{ margin-top: 2.7mm; font-size: 25pt; line-height: 1.08; letter-spacing: -.035em; font-weight: 750; }}
-.credentials {{ margin-top: 1.7mm; color: #bae6fd; font-size: 9.2pt; font-weight: 600; }}
-.lead {{ margin-top: 2.4mm; max-width: 124mm; color: #a9bac3; font-size: 8.2pt; line-height: 1.4; }}
-.content {{ flex: 1; min-height: 0; padding: 0 11mm 3mm; display: flex; flex-direction: column; }}
-.metrics {{ position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.2mm; margin-top: -4.5mm; }}
-.metric {{ min-height: 24mm; padding: 2.8mm 3mm; border: 1px solid #254357; border-radius: 2.6mm; background: #101c25; box-shadow: 0 2mm 5mm rgba(0,0,0,.18); }}
-.metric strong {{ display: block; color: {BLUE}; font-size: 18pt; line-height: 1; letter-spacing: -.04em; }}
-.metric span {{ display: block; margin-top: 1.8mm; color: #b3c2ca; font-size: 6.35pt; line-height: 1.32; }}
+.hero {{ height: 46mm; flex: none; padding: 6mm 10mm 0; background: url('{hero}') center / 100% 100% no-repeat; }}
+.eyebrow {{ color: {BLUE}; font-size: 9.5pt; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }}
+h1 {{ margin-top: 2.7mm; font-size: 27pt; line-height: 1.08; letter-spacing: -.035em; font-weight: 750; }}
+.credentials {{ margin-top: 1.7mm; color: #bae6fd; font-size: 11pt; font-weight: 600; }}
+.lead {{ margin-top: 2.4mm; max-width: 156mm; color: #d4e2ea; font-size: 10pt; line-height: 1.4; }}
+.content {{ flex: 1; min-height: 0; padding: 0 10mm 3mm; display: flex; flex-direction: column; }}
+.metrics {{ position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.2mm; margin-top: -1mm; }}
+.metric {{ min-height: 32mm; padding: 2.8mm 2.5mm; border: 1px solid #254357; border-radius: 2.6mm; background: #101c25; box-shadow: 0 2mm 5mm rgba(0,0,0,.18); }}
+.metric strong {{ display: block; color: {BLUE}; font-size: 23pt; line-height: 1; letter-spacing: -.04em; }}
+.metric span {{ display: block; margin-top: 1.8mm; color: #d4e2ea; font-size: 9pt; line-height: 1.32; }}
 .section {{ flex: 1 1 auto; margin-top: 3mm; display: flex; flex-direction: column; }}
-.section-title {{ display: flex; align-items: center; gap: 2.4mm; margin-bottom: 1.8mm; color: #7dd3fc; font-size: 7pt; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }}
+.section-title {{ display: flex; align-items: center; gap: 2.4mm; margin-bottom: 1.8mm; color: #7dd3fc; font-size: 9.5pt; font-weight: 750; letter-spacing: .07em; text-transform: uppercase; }}
 .section-title::after {{ content: ''; height: 1px; flex: 1; background: linear-gradient(90deg, #24506b, transparent); }}
-.leadership {{ flex: 1; display: grid; grid-template-columns: 1.15fr .85fr; gap: 2.4mm; }}
-.role {{ position: relative; min-height: 35mm; padding: 3.2mm 3.5mm; border: 1px solid #213746; border-radius: 2.6mm; background: #10191f; display: flex; flex-direction: column; justify-content: center; }}
+.leadership {{ flex: 1; display: grid; grid-template-columns: 1.08fr .92fr; gap: 2.4mm; }}
+.role {{ position: relative; min-height: 35mm; padding: 3mm; border: 1px solid #213746; border-radius: 2.6mm; background: #10191f; display: flex; flex-direction: column; justify-content: center; }}
 .role.featured {{ border-color: #25638a; background: linear-gradient(135deg, #102534, #10191f 70%); }}
-.role h3 {{ font-size: 10.3pt; line-height: 1.18; }}
-.role .subtitle {{ margin-top: 1mm; color: #7dd3fc; font-size: 7.15pt; line-height: 1.3; font-weight: 650; }}
-.role p {{ margin-top: 1.6mm; color: #a9bac3; font-size: 6.75pt; line-height: 1.37; }}
+.role h3 {{ font-size: 12pt; line-height: 1.18; }}
+.role .subtitle {{ margin-top: 1mm; color: #7dd3fc; font-size: 9pt; line-height: 1.3; font-weight: 650; }}
+.role p {{ margin-top: 1.6mm; color: #d4e2ea; font-size: 9pt; line-height: 1.37; }}
 .role .partner {{ color: {BLUE}; font-weight: 750; }}
 .education-grid {{ flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm; }}
-.education {{ min-height: 22mm; padding: 2.6mm 3mm; border-left: 2px solid {DEEP_BLUE}; border-radius: 0 2.2mm 2.2mm 0; background: #10191f; display: flex; flex-direction: column; justify-content: center; }}
-.education h3 {{ max-width: 82mm; font-size: 7.35pt; line-height: 1.25; }}
-.education .institution {{ margin-top: .7mm; color: #7dd3fc; font-size: 6.2pt; font-weight: 700; letter-spacing: .08em; }}
-.education p {{ margin-top: .7mm; color: #a9bac3; font-size: 6.25pt; line-height: 1.3; }}
+.education {{ min-height: 30mm; padding: 2.2mm 2.6mm; border-left: 2px solid {DEEP_BLUE}; border-radius: 0 2.2mm 2.2mm 0; background: #10191f; display: flex; flex-direction: column; justify-content: center; }}
+.education h3 {{ max-width: 82mm; font-size: 9.3pt; line-height: 1.25; }}
+.education .institution {{ margin-top: .7mm; color: #7dd3fc; font-size: 8.5pt; font-weight: 700; letter-spacing: .08em; }}
+.education p {{ margin-top: .7mm; color: #d4e2ea; font-size: 8.5pt; line-height: 1.3; }}
 .competency-grid {{ flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 2.2mm; }}
-.competency {{ display: flex; align-items: center; gap: 2.5mm; min-height: 19mm; padding: 2.4mm 2.8mm; border: 1px solid #1e3442; border-radius: 2.3mm; background: #0f181e; }}
+.competency {{ display: flex; align-items: center; gap: 2mm; min-height: 25mm; padding: 2.2mm 2.4mm; border: 1px solid #1e3442; border-radius: 2.3mm; background: #0f181e; }}
 .competency-icon {{ flex: none; display: grid; place-items: center; width: 8mm; height: 8mm; border: 1px solid #28658b; border-radius: 2mm; color: {BLUE}; background: #112736; }}
 .competency-icon svg {{ width: 5mm; height: 5mm; }}
-.competency h3 {{ font-size: 7.15pt; line-height: 1.25; }}
-.competency p {{ margin-top: .8mm; color: #9fb2bd; font-size: 6.1pt; line-height: 1.3; }}
-.footer {{ flex: none; margin-top: auto; padding: 3mm 11mm 5mm; border-top: 1px solid #24404f; background: #0d171d; }}
-.footer-grid {{ display: grid; grid-template-columns: 1.05fr 1fr 19mm; gap: 4mm; align-items: center; }}
-.footer h2 {{ font-size: 10.5pt; line-height: 1.2; }}
-.footer .reply {{ margin-top: 1mm; color: #9fb2bd; font-size: 6.6pt; }}
+.competency h3 {{ font-size: 9pt; line-height: 1.25; }}
+.competency p {{ margin-top: .8mm; color: #d4e2ea; font-size: 8.5pt; line-height: 1.3; }}
+.footer {{ flex: none; margin-top: auto; padding: 3mm 10mm 4mm; border-top: 1px solid #24404f; background: #0d171d; }}
+.footer-grid {{ display: grid; grid-template-columns: .95fr 1.1fr 19mm; gap: 3mm; align-items: center; }}
+.footer h2 {{ font-size: 11pt; line-height: 1.2; }}
+.footer .reply {{ margin-top: 1mm; color: #9fb2bd; font-size: 8.5pt; }}
 .socials {{ display: flex; gap: 1.5mm; margin-top: 2.2mm; }}
-.social {{ display: flex; flex-direction: column; align-items: center; gap: .7mm; min-width: 13mm; color: #9ed9f7; font-size: 4.7pt; }}
+.social {{ display: flex; flex-direction: column; align-items: center; gap: .7mm; min-width: 14mm; color: #9ed9f7; font-size: 7pt; }}
 .social svg {{ width: 4.4mm; height: 4.4mm; padding: .8mm; box-sizing: content-box; border: 1px solid #28516a; border-radius: 1.5mm; background: #11232f; }}
 .contacts {{ display: flex; flex-direction: column; gap: 1.5mm; }}
-.contact {{ display: flex; align-items: center; gap: 1.7mm; color: #c6d6de; font-size: 6.7pt; line-height: 1.2; }}
+.contact {{ display: flex; align-items: center; gap: 1.7mm; color: #c6d6de; font-size: 9pt; line-height: 1.2; }}
 .contact svg {{ flex: none; width: 3.7mm; height: 3.7mm; color: {BLUE}; }}
-.qr {{ display: block; text-align: center; color: #8fa6b3; font-size: 5.2pt; }}
+.qr {{ display: block; text-align: center; color: #8fa6b3; font-size: 7.5pt; }}
 .qr img {{ display: block; width: 18mm; height: 18mm; margin-bottom: 1mm; border: 1.2mm solid white; border-radius: 1.5mm; }}
 </style></head>
 <body><main class="page">
@@ -245,6 +245,10 @@ async def render() -> None:
         await page.evaluate('document.fonts.ready')
         dimensions = await page.evaluate('({width: document.documentElement.scrollWidth, height: document.documentElement.scrollHeight})')
         print('Dimensões renderizadas:', dimensions)
+        overflow = await page.evaluate('''() => [...document.querySelectorAll('.page, .content, .metric, .role, .education, .competency, .footer')].filter(el => el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 2).map(el => ({class:el.className, height:el.clientHeight, scroll:el.scrollHeight, width:el.clientWidth, scrollWidth:el.scrollWidth}))''')
+        print('Blocos com transbordamento:', overflow)
+        if overflow:
+            raise RuntimeError('Há conteúdo fora dos limites da página: ' + str(overflow))
         await page.pdf(path=str(raw_pdf), format='A4', print_background=True, prefer_css_page_size=True)
         await browser.close()
 
